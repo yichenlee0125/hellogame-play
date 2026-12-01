@@ -14,9 +14,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=ZCOOL+QingKe+HuangYou&family=ZCOOL+KuaiLe&display=swap" />
-  <link rel="stylesheet" href="./fonts/mkwtyt/result.css" />
-  <script type="module" crossorigin src="./assets/index-4epUFOQz.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-CkFw-ChJ.css">
+  <link rel="stylesheet" href="./fonts/mkwtyt/result.css" />
+  <script type="module" crossorigin src="./assets/index-MUTqQ7xf.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BkM4Jl2L.css">
 </head>
 <body>
     <svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs><path id="game-return" fill="currentColor" d="M10 5 2 12l8 7v-4c7 0 10 2 10 5 5-7 0-12-10-12z"/></defs></svg>
@@ -336,6 +336,12 @@
       </footer>
       <output id="study-status" role="status"></output>
     </aside>
+    <section id="scr-load-error" class="screen modal" role="alertdialog" aria-labelledby="load-error-title">
+      <div class="card">
+        <h2 id="load-error-title">关卡加载失败</h2>
+        <button class="btn primary" id="btn-load-home">返回首页</button>
+      </div>
+    </section>
     <!-- 死亡 -->
     <section id="scr-dead" class="screen modal">
       <div class="card">
@@ -375,7 +381,7 @@
         <button class="ld-start" id="ld-start" type="button" tabindex="-1">出发吧！</button>
       </div>
     </div>
-  </div>
+  </div>
   <script>
     if (document.documentElement.classList.contains('landscape-host')) {
       const frame = document.createElement('iframe');
